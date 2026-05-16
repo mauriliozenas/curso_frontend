@@ -1,0 +1,157 @@
+/* Aula 01 - CSS Para pagina de boas vindas 
+Metodololia: MOBILE-FIRST 
+
+- Estilos base são otimizados para Celulares (Viewport pequeno)
+- Telas maiores recebem ajustes via Media Queries 
+- Garante boas experiencias em qualquer dispositivo
+
+Estrutura do CSS:
+    Estilos Globais (body, fonte)
+    Estilos do Header (cabeçalho)
+    Estilo da Main (conteudo principal)
+    Estilos dos elemetos (img,p, buttons)
+    Media queries para desktop (ao final)
+*/
+
+/* Estilos Globais (Base Mobile) */
+
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Define
+    a familia de fontes de padrão 
+    
+    */
+
+    background-color: #f4f4f4;
+    /* Define a cor de fundo da pagina */
+
+    color: #333;
+    /*Cor padrão dos nossos textos*/
+
+    margin: 0;
+    /* espaçamento externo do elemento*/
+    padding: 0;
+    /*espaçamento interno do elemento*/
+
+    text-align: center;
+    /* Alinha todo o texto ao centro*/
+
+}
+
+header {
+
+    background-color: #2c3e50;
+    /* */
+    color: #fff;
+    /* padding: 30px 15px; */
+}
+
+h1 {
+    font-size: 1.8rem;
+    /* Tamanho de fonte (1.8rem = 28.8px */
+
+    font-weight: 700;
+    /*Peso da fonte (mais grosso = destaque*/
+
+    /* background-color: aqua;*/
+
+    /* Estilo da Main - (Conteudo Principal)*/
+}
+
+main {
+    padding: 30px 15px;
+    /*Espaçamento interno do elemento*/
+}
+
+/* Estilos dos Elementos */
+
+/* Estilo de img */
+img {
+    width: 100%;
+    /*Para imagem ocupar 100% do espaço de largura*/
+    max-width: 300%;
+    /*O tamanho maximo da nossa imagem*/
+    border-radius: 10px;
+    /*Bordas arredondadas*/
+    border: 1px;
+    /*Para colocar borda*/
+    margin-bottom: 20px;
+    /*Espaçamento embaixo da imagem*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /*Sombra sutil de profundidade*/
+
+}
+
+/*Estilo dos paragrafos*/
+p {
+    font-size: 1rem;
+    /*Tamanho de fonte*/
+    margin-bottom: 30px;
+    /*Espaçamento abaixo do prabrafo*/
+    line-height: 1.5;
+    /*Espaçamento entre linhas para ocupar toda a largura*/
+}
+
+.button {
+    display: block;
+    /*Display block faz o link ocupar toda a largura disponivel*/
+    background-color: #e67e22;
+    color: #fff;
+    /*Cor do Texto*/
+
+    padding: 15px;
+    /*Espaçamento interno*/
+    text-decoration: none;
+    /*Para tirar a decoração dos links*/
+    border-radius: 5px;
+    /*Bordas arredondadas*/
+    font-weight: bold;
+    /*Peso da Fonte*/
+    transition: backgroun-color 0.3s ease;
+    /*transição suave da cor de fundo*/
+
+}
+
+footer {
+    background-color: #2c3e50;
+    /*Cor de fundo*/
+    color: #bdc3c7;
+    padding: 15px 0;
+    /*Espaçamento interno*/
+    width: 100%;
+    /*Largura de 100%*/
+
+}
+
+/* @Media Query: Telas maiores (Desktop)*s/ */
+    @media (min-width: 768px) {
+      h1{
+        font-size: 2.5rem;
+        /* Tamanho da font maior */
+
+      } 
+      
+      p{
+        font-size: 1.2rem;
+        max-width: 600px;/*Maximo de largura*/
+        margin: 0 auto 30px; /*ajustando o espaçamento interno*/
+
+      }
+
+      .button{
+        display: inline-block /*Botão volta a ser pequeno para desktop*/;
+        padding: 15px 40px; /*Espaçãmento interno*/
+
+      }
+
+      footer{
+        position: fixed; /*Posicionamento do elemento fixado*/
+        bottom: 0;/*Espaçamento embaixo do elemento*/
+      }
+    }
