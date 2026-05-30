@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<!-- Aula 04 - FORMULARIO DE INSCRIÇÃO
+
+-->
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="=width-device-width, initial-scale=1.0">
+    <title>Aula 04 - Formulario de Inscrição</title>
+    <link rel="stylesheet" href="./css/style.css"/>
+    
+</head>
+<body>
+ <!--WRAPPER DO FORMULARIO  -->
+ <!-- Div container qe centraliza e estiliza o formulario -->
+  <div class="form-wrapper">
+
+    <!-- FORMULARIO PRINCIPAL -->
+     <!-- tag semântica <form> indica que é um formulario 
+        Atributos utilizados
+        - method: como enviar os dados (GET ou POST)
+        - action: para onde enviar os dados
+        -->
+
+        <form class="event-form">
+        <!-- Titulo do formulario -->
+        <h2> Inscrição Tech Summit</h2>
+
+        <!-- GRUPO DE FORMULARIO -->
+         <!-- cada input é envolvido em uma div(form-group) para melhor 
+          organização -->
+        <div class="form-group">
+            <!-- LABEL - (Rótulo) -->
+             <!-- Importante para acessibilidade o atributo (for) conectar ao id do
+              input. Quando o usuario clica na label, o input recebe o foco -->
+            <label for="">Nome completo</label>
+            
+            <!-- INPUT TYPE="TEXT" (Campo de Texto) -->
+             <!-- 
+                -id: Identificador unico (conecta ele com label)
+                -type: Tipo de entrada de dados ( text= texto simples)
+                -placeholder: texto de sugestão (desaparece ao digitar)
+                -required: campo obrigatório (não permite enviar o formulario
+                com o campo vazio) -->
+            <input type="text" id="nome" placeholder="nome completo">
+
+        </div>
+        <!-- Grupo de email -->
+         <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seuemail@email.com">
+         </div>
+         
+         <!-- Grupo 3 SELECT (seleção) -->
+          <div class="form-group">
+            <label for="area"> Àrea de Interesse</label>
+            
+            <!-- permite que o usuario escolha uma opção de uma lista 
+             pré-definida -->
+            <select id="area">
+                <!-- Opções do dropdown -->
+                 <!-- value: valor enviado no formulario (não é o que o usuario vê) -->
+                <option value="">Selecione uma opção</option>
+                <option value="frontend">Front-end</option>
+                <option value="backend">Back-end</option>
+                <option value="design">UI/UX Design</option>
+            </select>
+          </div>
+            <!-- grupo de text area (texto longos) -->
+
+          <div class="form-group">
+            <label for="msg">Por que quer participar </label>
+             <!-- TEXTAREA -->
+             <!-- Permite entrada de texto em multiplas linhas
+              atributo rows define a altura da linha inicial (4 linhas) 
+              -->
+            <textarea id="msg" rows="4"> </textarea>
+
+            <!-- Botão de enviar -->
+            <!-- type ="submit" faz com que o formulario seja enviado ao clicar
+                    o envento de envio pode ser capturado com Javascript para 
+                    validação adicional  -->
+          </div>
+          <button type="submit">Enviar Inscrição</button>
+
+          </div>
+      </form>
+   </div>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+
+/* 
+
+AULA 04 - CSS PARA FORMULARIO DE INSCRIÇÃO
+TOPICOS PRINCIPAIS: 
+1. Estilização de inputs, selects e textearea
+2. Layout flexbox para groups de formulário
+3. Botões interativos com houver
+4. Backgrouns em gradiente (desktop)
+5. Sombras de profundidade
+
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'inter' sans-serif;
+    background-color: blueviolet;
+    padding: 20px;
+    
+    /* 
+        FLEXBOX: Centralizar o formulário
+        justify-content: center = centralizando horizontalmente
+        align-items: center = alinhando no top (mobile para facilitar o scroll)
+    */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* altura minima para ocupar a tela toda */
+    min-height: 100vh;
+}
+
+    /* WRAPPER DO FORMULARIO */
+    .form-wrapper{
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* Titulo do Formulario */
+    h2{
+        text-align: center;
+        font-size: 1.4rem;
+        color: #333;
+
+
+    }
+
+    .form-group{
+        /* Organizando label sobre input */
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 15px;
+    }
+
+    label {
+        margin-bottom: 5px;
+        font-size: 0.9rem;
+        font-weight: bold;
+    }
+
+    input, section, textarea {
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+
+    }

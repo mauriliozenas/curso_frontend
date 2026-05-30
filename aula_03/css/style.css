@@ -1,0 +1,118 @@
+/* 
+AULA 03 - CSS PARA PÁGINA DE RECEITA
+
+
+TÓPICOS PRINCIPAIS
+
+1. Estilos globais
+2. Container de receita
+3. Títulos e seções
+4. Listas flexiveis
+5. Tabelas responsivas
+6. Media Queries
+*/
+
+/* Estilos Globais */
+
+/* Reset do css padrão do navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfcf0;
+    padding: 15px;
+    color: #4a3728;
+}
+
+/* CONTAINER DE RECEITA */
+.recipe-container {
+    background: #ffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0,0, 0.05);
+}
+
+/* TÍTULOS E SEÇÕES */
+
+h1 {
+    text-align: center; /*Titulo centralizado*/
+    color: #d35400;
+    font-size: 1.5rem;
+}
+
+h2{
+    margin: 25px;
+}
+
+/* LISTAS FLEXIVEIS */
+
+.flex-list {
+    display: flex; /*ativa o modelo flexbox para esse elemento*/
+    flex-direction: column; /* alinha a direção dos itens ( coluna itens empilhados e row itens lado a lado*/
+    gap: 10px;/*Espaçamento entre itens*/
+    list-style: none; /*Remove o marcador da lista*/
+}
+
+/*Estilo de cada item da lista*/
+.flex-list li {
+    background: #fff3e0;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/*SEÇÔES*/
+.info {
+    /* Se a tela ficar muito larga em mobile, permite scroll horizontal */
+    overflow-x: auto;
+}
+
+table{
+    width: 100%; /* Ocupar a largura 100% disponivel*/
+    min-width: 300px; /* Largura minima */ 
+    border-collapse: collapse; /*Remover espaço entre as bordas da celula*/
+    
+    margin-top: 20px; /*Espaço acima da tabela*/
+    
+}
+
+th, td{
+    padding: 10px; /* Espaçamento interno*/
+    font-size: 0.9rem; /*Tamanho da fonte do mabile*/
+    border-bottom: 1px; /**/
+}
+
+/*Media Query: TABLET/DESKTOP*/
+
+@media(min-width: 768px){
+    .recipe-container{
+        max-width: 800px; /*Maximo de largura*/
+        margin: 0 auto; /*Centralizou horizontalmente*/
+        padding: 40px; /*Mais espaço interno*/
+    }
+
+    h1 {
+        font-size: 2.2rem; /*Tamanho do titulo*/
+    }
+
+    .flex-list{
+        flex-direction: row; /**/
+        justify-content: center; /**/
+    }
+    .flex-list li{
+        padding: 10px 20px;
+        border-radius: 50px;
+    }
+
+    th, td{
+    padding: 10px; /* Espaçamento interno*/
+    font-size: 0.9rem; /*Tamanho da fonte do mabile*/
+    border-bottom: 1px; /**/
+}
+
+
+}
